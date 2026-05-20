@@ -1,6 +1,6 @@
 # Hi 👋, I'm Rohit Prabakaran
 
-💻 IT & Cybersecurity Student
+💻 Computer Science Student
 
 🔐 Passionate about Cybersecurity, Networking & Digital Forensics
 
